@@ -1,0 +1,9 @@
+ANA SALVADOR ARQUITECTURA - VISTA PREVIA EN GITHUB PAGES
+
+1. En GitHub crea un repositorio nuevo llamado ana-salvador-web-preview, de tipo PUBLIC (sin datos privados).
+2. En la pagina del repositorio, selecciona Add file > Upload files.
+3. Descomprime este ZIP y arrastra index.html, la carpeta assets y .nojekyll (si tu sistema muestra ocultos). Haz Commit changes.
+4. Ve a Settings > Pages, en Build and deployment elige Deploy from a branch; Branch main y carpeta /(root). Guarda.
+5. GitHub mostrara la direccion del sitio. Normalmente: https://TU_USUARIO.github.io/ana-salvador-web-preview/
+
+Esta publicacion sera PUBLICA. Antes de compartirla con clientes revisa informacion personal, derechos de imagen, avisos legales y formularios. No contiene un backend de envio de formularios.
